@@ -78,6 +78,27 @@ men don't carry reports." Care shows as preparation, not speeches.
 Canonical name is Eldric everywhere (Aldric was an image-prompt alias,
 removed 2026-12-19).
 
+## Race touches
+
+Sensory and physical, never dialect. One or two per character per book;
+more becomes a costume. Added 2026-12-19:
+
+- **Drow (Drusniel, Szoravel)** — Sound before sight, at home in darkness
+  that stops others (6.3, 34.1). Decades as a planning unit (29.2).
+- **Dwarves (Dulint, Balin)** — Stone sense through the palm: boots felt
+  through rock before they are heard (8.4). Dulint reads it exactly;
+  Balin copies him and miscounts. Learning, in his hands.
+- **Goblin (Srietz)** — Nose first: identifies by scent before sight
+  (15.4). Nervous fingers already sort vials by touch (25.3); ears do the
+  emotional work. Do not add more ear beats.
+- **Dragon (Nyxara)** — Human timescales do not register: thirty years
+  said the way a human says last winter (21.4). Patience like weather.
+- **Shapeshifter (Elion)** — Smell arrives first, sight catches up (13.5);
+  guards smell different when they look at him (13.2). Senses in the wrong
+  order after changes, so later costs land.
+- **Humans (Eldric, Maris)** — Baseline. Short lives against drow and
+  dragon time; Eldric counting 347 days already does this. Leave alone.
+
 ## Shared rules
 
 - Catchphrases are rare on purpose. One use can carry a book. Do not add
