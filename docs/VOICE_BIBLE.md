@@ -120,3 +120,11 @@ more becomes a costume. Added 2026-12-19:
   probing imitates the window's measurement signature (37.1, 38.2);
   three weeks was Szoravel's plan, three days is the real window (34.5,
   36); Ymirgard is Frostgard's god of winter, the Frostwarden.
+- Surgical beats added 2026-12-19, do not contradict: the Voice's help
+  can be refused and refusal costs (5.5, Drusniel reaches alone and
+  bleeds for it); the Null was Zaelar's only one, surrendered in 7.3;
+  waiting is priced and rejected in the 37.1 inventory, his reasoning
+  not carelessness; Annariel's anchor is the thumb smoothing a scroll's
+  edge twice before the thing that matters (planted 1.1, echoed 46.3);
+  who paid for the Vrinn steel is still unknown, that account is open
+  (46.3). No answer invented for Vrinn or Annariel.
