@@ -2,8 +2,8 @@
   "name": "Vondar",
   "title": "The Eternal Forgemaster",
   "titlees": "El Forjador Eterno",
-  "description": "Vondar, the Eternal Forgemaster, is the neutral dwarven deity who presides over the creation of weapons, armor, and other objects of war. His mark is believed to be imbued in every piece of dwarven-crafted metal, from the humblest of nails to the mightiest of warhammers. The ringing of hammer on anvil is said to be the beat of Vondar's heart, and as long as the dwarves continue to create, he will guide and protect them, emphasizing the importance of skill, dedication, and innovation in their work.",
-  "descriptiones": "Vondar, el Forjador Eterno, es la deidad enana neutral que preside la creación de armas, armaduras y otros objetos de guerra. Se cree que su huella está imbuida en cada pieza de metal forjado por los enanos, desde el más humilde de los clavos hasta el más poderoso de los martillos de guerra. Se dice que el tañido del martillo sobre el yunque es el latido del corazón de Vondar, y que mientras los enanos continúen creando, él los guiará y protegerá, enfatizando la importancia de la habilidad, la dedicación y la innovación en su trabajo.",
+  "description": "Vondar is the dwarves' forgemaster, and he cares about one thing: work done properly. Weapons, armour, nails — if it came off an anvil, his mark is on it somewhere. His priests say the hammer's ring is his heartbeat. The dwarves do not argue. They just keep hammering, and try not to shame the metal.",
+  "descriptiones": "Vondar es el maestro de fragua de los enanos, y le importa una sola cosa: el trabajo bien hecho. Armas, armaduras, clavos: si salió de un yunque, su marca está en alguna parte. Sus sacerdotes dicen que el tañido del martillo es el latido de su corazón. Los enanos no discuten. Siguen martillando, y tratan de no avergonzar al metal.",
   "thumbnail": "vondar.jpg",
   "god": true,
   "social": [
