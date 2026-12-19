@@ -2,8 +2,8 @@
   "name": "Venemora",
   "title": "Sovereign of the Sunless Realm",
   "titlees": "Soberana del reino sin sol",
-  "description": "Venemora rules the Sunless Realm the way poison rules a cup: quietly, and then all at once. The drow houses compete for her favour with cruelty, because cruelty is the coin she accepts. Her temples are lined with bones. Her whispers turn allies into enemies. Without her, the drow say, the dark would swallow them. With her, it swallows them slower.",
-  "descriptiones": "Venemora gobierna el Reino sin Sol como el veneno gobierna una copa: en silencio, y luego de golpe. Las casas drow compiten por su favor con crueldad, porque la crueldad es la moneda que acepta. Sus templos están revestidos de huesos. Sus susurros convierten aliados en enemigos. Sin ella, dicen los drow, la oscuridad los tragaría. Con ella, los traga más despacio.",
+  "description": "Venemora is the drow goddess of venom and lies, and the sovereign of the Sunless Realm. Drow houses compete for her favour, often through cruelty and manipulation. Her temples contain the bones of sacrifices. The drow believe they need her protection to survive underground, even though her favour is dangerous.",
+  "descriptiones": "Venemora es la diosa drow del veneno y las mentiras, y la soberana del Reino sin Sol. Las casas drow compiten por su favor, a menudo mediante la crueldad y la manipulación. Sus templos contienen los huesos de sacrificios. Los drow creen que necesitan su protección para sobrevivir bajo tierra, aunque su favor es peligroso.",
   "thumbnail": "venemora.jpg",
   "god": true,
   "social": [

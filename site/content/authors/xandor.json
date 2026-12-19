@@ -2,8 +2,8 @@
   "name": "Xandor",
   "title": "Druid",
   "titlees": "Druida",
-  "description": "Xandor knows old artifacts and older prophecies, and he has the druid's habit of warning you without quite telling you what about. It is not cruelty. It is experience. He has seen what men do with knowledge given too early, and he would rather be thought secretive than be proved right over a grave.",
-  "descriptiones": "Xandor conoce artefactos viejos y profecías más viejas aún, y tiene la costumbre druídica de advertirte sin decirte del todo de qué. No es crueldad. Es experiencia. Ha visto lo que hacen los hombres con el conocimiento dado demasiado pronto, y prefiere que lo crean reservado a tener razón sobre una tumba.",
+  "description": "Xandor is a druid with Zuraldi heritage who studies ancient artifacts and prophecies. He often recognises danger before others do, but he does not always explain everything he knows. He believes information given at the wrong time can cause as much harm as ignorance.",
+  "descriptiones": "Xandor es un druida de ascendencia zuraldi que estudia artefactos antiguos y profecías. A menudo reconoce el peligro antes que otros, pero no siempre explica todo lo que sabe. Cree que la información dada en el momento equivocado puede causar tanto daño como la ignorancia.",
   "thumbnail": "xandor.jpg",
   "god": false,
   "social": [

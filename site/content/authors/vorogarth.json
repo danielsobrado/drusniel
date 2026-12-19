@@ -2,8 +2,8 @@
   "name": "Vorogarth",
   "title": "The Shadowlord",
   "titlees": "El Señor de las Sombras",
-  "description": "Vorogarth is darkness that wants. The Shadowlord, the Whisperer of Ruin, the Devourer of Souls — the names pile up because no single one is ugly enough. Tyrants pray to him, and dark sorcerers, and men who have already sold everything else. He always answers. That is the worst thing about him.",
-  "descriptiones": "Vorogarth es una oscuridad que desea. El Señor de las Sombras, el Susurrador de la Ruina, el Devorador de Almas: los nombres se acumulan porque ninguno solo es lo bastante feo. Le rezan los tiranos, y los hechiceros oscuros, y los hombres que ya han vendido todo lo demás. Él siempre responde. Eso es lo peor de él.",
+  "description": "Vorogarth is the god of darkness, corruption, and power. He is called the Shadowlord, the Whisperer of Ruin, and the Devourer of Souls. Tyrants and dark sorcerers seek his help because he offers power without requiring them to change. The cost comes later.",
+  "descriptiones": "Vorogarth es el dios de la oscuridad, la corrupción y el poder. Se le llama el Señor de las Sombras, el Susurrador de la Ruina y el Devorador de Almas. Los tiranos y los hechiceros oscuros buscan su ayuda porque ofrece poder sin exigirles cambiar. El coste llega después.",
   "thumbnail": "vorogarth.jpg",
   "god": true,
   "social": [

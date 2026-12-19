@@ -2,8 +2,8 @@
   "name": "Faelyn",
   "title": "The Guardian",
   "titlees": "El Guardián",
-  "description": "Faelyn is the elves' god of the wild, which is not the same as a god of gardens. Things grow under him, and things rot, and things eat each other in the dark between the trees. His druids and rangers know better than to call that kind. They call it true, and they leave the forest alone where they can.",
-  "descriptiones": "Faelyn es el dios élfico de lo salvaje, que no es lo mismo que un dios de jardines. Bajo él las cosas crecen, y las cosas se pudren, y las cosas se comen unas a otras en la oscuridad entre los árboles. Sus druidas y guardabosques saben que eso no es bondad. Lo llaman verdad, y dejan el bosque en paz cuando pueden.",
+  "description": "Faelyn is the elven god of nature and the guardian of forests. His domain includes growth, decay, and death, not only the parts of nature people find pleasant. Elven druids and rangers follow him because they understand that the wild is necessary, but not safe.",
+  "descriptiones": "Faelyn es el dios élfico de la naturaleza y el guardián de los bosques. Su dominio incluye el crecimiento, la decadencia y la muerte, no solo las partes de la naturaleza que a la gente le resultan agradables. Los druidas y guardabosques elfos lo siguen porque entienden que lo salvaje es necesario, pero no seguro.",
   "thumbnail": "faelyn.jpg",
   "god": true,
   "social": [

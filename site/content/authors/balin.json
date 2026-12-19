@@ -2,8 +2,8 @@
   "name": "Balin",
   "title": "Dwarf",
   "titlees": "Enano",
-  "description": "Balin is Dulint's nephew, young for a dwarf and impatient even by the standards of the young. He was learning the mining trade when his pick turned up the artifact. Since then he has wanted to act first and argue after, which is a good way to be brave and a better way to be dead.",
-  "descriptiones": "Balin es sobrino de Dulint, joven para un enano e impaciente incluso para los jóvenes. Estaba aprendiendo el oficio de minero cuando su pico desenterró el artefacto. Desde entonces quiere actuar primero y discutir después, que es una buena manera de ser valiente y una mejor de acabar muerto.",
+  "description": "Balin is a young dwarf scout and Dulint's nephew. He was learning to mine when he found the artifact. He is quick, impatient, and usually argues for acting before the group has finished discussing the risks.",
+  "descriptiones": "Balin es un joven explorador enano y sobrino de Dulint. Estaba aprendiendo a minar cuando encontró el artefacto. Es rápido, impaciente y suele defender actuar antes de que el grupo termine de discutir los riesgos.",
   "thumbnail": "balin.jpg",
   "god": false,
   "social": [

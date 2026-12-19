@@ -2,8 +2,8 @@
   "name": "Ymirgard",
   "title": "The Frostwarden",
   "titlees": "El Guardián del Hielo",
-  "description": "Ymirgard is Frostgard's god: winter, endurance, and the long dark that tests both. He does not promise his people warmth or mercy. He promises that those who stand their watch, mend their walls and bury their dead without whining will still be standing in spring. In Frostgard, that passes for love.",
-  "descriptiones": "Ymirgard es el dios de Frostgard: el invierno, la resistencia y la larga oscuridad que pone a prueba ambas. No promete a su gente calor ni misericordia. Promete que quienes hagan su guardia, reparen sus muros y entierren a sus muertos sin quejarse seguirán en pie en primavera. En Frostgard, eso pasa por amor.",
+  "description": "Ymirgard is the god of Frostgard, winter, and endurance. He does not promise comfort. His followers believe people survive by preparing, standing watch, and doing necessary work without complaint. In Frostgard, endurance is treated as a virtue.",
+  "descriptiones": "Ymirgard es el dios de Frostgard, el invierno y la resistencia. No promete comodidad. Sus seguidores creen que la gente sobrevive preparándose, haciendo guardia y realizando el trabajo necesario sin quejarse. En Frostgard, la resistencia se trata como una virtud.",
   "thumbnail": "ymirgard.jpg",
   "god": true,
   "social": [

@@ -2,8 +2,8 @@
   "name": "Merrik",
   "title": "Coastal Merchant",
   "titlees": "Comerciante Costero",
-  "description": "Merrik trades valuable cargo along the Wyrmreach coast, where a warm welcome and a sharp knife are often the same thing. Part goblin, all merchant, he smiles, he pours, he remembers what you owe him. His kindness is real enough. It is just never free.",
-  "descriptiones": "Merrik comercia con cargamentos valiosos por la costa de Wyrmreach, donde una cálida bienvenida y un cuchillo afilado suelen ser lo mismo. Parte goblin, mercader por completo, sonríe, sirve vino y recuerda lo que le debes. Su amabilidad es real. Solo que nunca es gratis.",
+  "description": "Merrik is a merchant with human and goblin ancestry who trades valuable cargo along the Wyrmreach coast. He is welcoming, observant, and careful with money. He will help people when he can. He also keeps track of what that help is worth.",
+  "descriptiones": "Merrik es un mercader de ascendencia humana y goblin que comercia con cargamentos valiosos por la costa de Wyrmreach. Es acogedor, observador y cuidadoso con el dinero. Ayuda a la gente cuando puede. También lleva la cuenta de lo que vale esa ayuda.",
   "thumbnail": "merrik.jpg",
   "god": false,
   "social": [

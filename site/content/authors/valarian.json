@@ -2,8 +2,8 @@
   "name": "Valarian",
   "title": "The Unrelenting Protector",
   "titlees": "El Protector Implacable",
-  "description": "Valarian is the god men pray to when they want justice to mean something. Duty, law, the protection of people who cannot protect themselves — his paladins are taught to think before they draw, which makes them rarer and more dangerous than zealots. Justice, Valarian teaches, is unpopular work. Do it anyway.",
-  "descriptiones": "Valarian es el dios al que rezan los hombres cuando quieren que la justicia signifique algo. Deber, ley, protección de quienes no pueden protegerse: a sus paladines se les enseña a pensar antes de desenvainar, lo que los hace más raros y más peligrosos que los fanáticos. La justicia, enseña Valarian, es un trabajo impopular. Hazlo de todos modos.",
+  "description": "Valarian is the god of justice and duty. His paladins protect people who cannot protect themselves and uphold the law where they can. They are taught to think before they fight. Valarian's followers accept that doing the right thing is often unpopular and expensive.",
+  "descriptiones": "Valarian es el dios de la justicia y el deber. Sus paladines protegen a quienes no pueden protegerse y defienden la ley donde pueden. Se les enseña a pensar antes de luchar. Los seguidores de Valarian aceptan que hacer lo correcto suele ser impopular y costoso.",
   "thumbnail": "valarian.jpg",
   "god": true,
   "social": [

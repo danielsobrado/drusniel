@@ -2,8 +2,8 @@
   "name": "Groktar",
   "title": "The Ruthless Warlord",
   "titlees": "El Señor de la Guerra Feroz",
-  "description": "Groktar is the orcs' god of war, and he is not subtle about it. The Blooded Blade, the Breaker of Wills — his followers believe strength is the only virtue worth having and the weak exist to be taken. It is a hard creed. It is also the one that has kept the orcs feared, which to Groktar is the same as kept alive.",
-  "descriptiones": "Groktar es el dios orco de la guerra, y no se anda con sutilezas. La Hoja Ensangrentada, el Rompedor de Voluntades: sus seguidores creen que la fuerza es la única virtud que vale la pena y que los débiles existen para ser tomados. Es un credo duro. También es el que ha mantenido a los orcos temidos, que para Groktar es lo mismo que vivos.",
+  "description": "Groktar is the orc god of war and conquest. His followers call him the Blooded Blade and the Breaker of Wills. They believe strength is the highest virtue and that the weak should be ruled by the strong. Groktar rewards victory, not mercy.",
+  "descriptiones": "Groktar es el dios orco de la guerra y la conquista. Sus seguidores lo llaman la Hoja Ensangrentada y el Rompedor de Voluntades. Creen que la fuerza es la virtud más alta y que los débiles deben ser gobernados por los fuertes. Groktar recompensa la victoria, no la misericordia.",
   "thumbnail": "groktar.jpg",
   "god": true,
   "social": [
