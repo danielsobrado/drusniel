@@ -88,8 +88,9 @@ removed 2026-12-19).
   meaningful emphasis. Never around ordinary spoken dialogue.
 - Spanish mirrors English content and voice. Srietz stays third person,
   Maris keeps the same person-shift, Nyxara stays flat, the Voice stays
-  CAPS ledger. Address forms: tú singular within the parties; group form
-  to be kept consistent per character (Xandor uses vosotros).
+  CAPS ledger. Address forms: tú singular within the parties, vosotros
+  for a group. Formal ustedes only from formal strangers (Varesh, enemy
+  soldiers, officials), never between party members.
 - Canon lines added 2026-12-19, do not contradict: secondary containment
   behind the barrier gap failed centuries ago (38.2); Maris receives,
   cannot send (33); a dragon's frequency is what the lock refuses, power
