@@ -12,14 +12,14 @@ const PageAuthors = props => {
   const authors = useBlogAuthors('gods'); 
   const { language } = useContext(LanguageContext);
   // header: 'Main Characters'
-  let header = 'Gods of Astalor';
+  let header = 'Gods of Ilondar';
   if (language === "es") {
-    header = 'Los dioses de Astalor';
+    header = 'Los dioses de Ilondar';
   }
   // subheader: 'Interested in contributing? Reach out to us using the contact form. Always keen to explore and expand.'
-  let subheader = 'Discover the guardians of Astalor, where ancient spirits and earthly deities guide the fortunes of lands and people, intertwined with nature unyielding forces.';
+  let subheader = 'Discover the guardians of Ilondar, where ancient spirits and earthly deities guide the fortunes of lands and people, intertwined with nature unyielding forces.';
   if (language === "es") {
-    subheader = 'Descubre a los guardianes de Astalor, donde espíritus ancestrales y deidades terrenales guían las fortunas de tierras y pueblos, entrelazados con las fuerzas inquebrantables de la naturaleza.';
+    subheader = 'Descubre a los guardianes de Ilondar, donde espíritus ancestrales y deidades terrenales guían las fortunas de tierras y pueblos, entrelazados con las fuerzas inquebrantables de la naturaleza.';
   }
 
   return (

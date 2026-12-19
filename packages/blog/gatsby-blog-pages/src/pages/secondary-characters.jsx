@@ -17,9 +17,9 @@ const PageSecondaryCharacters = props => {
         header = 'Personajes Secundarios';
     }
 
-    let subheader = 'Meet the supporting cast of Astalor — allies, rivals, and enigmatic figures whose stories weave through the shadows of the main narrative, shaping the world in ways both seen and unseen.';
+    let subheader = 'Meet the supporting cast of Ilondar — allies, rivals, and enigmatic figures whose stories weave through the shadows of the main narrative, shaping the world in ways both seen and unseen.';
     if (language === "es") {
-        subheader = 'Conoce al elenco secundario de Astalor — aliados, rivales y figuras enigmáticas cuyas historias se entrelazan entre las sombras de la narrativa principal, dando forma al mundo de maneras vistas y ocultas.';
+        subheader = 'Conoce al elenco secundario de Ilondar — aliados, rivales y figuras enigmáticas cuyas historias se entrelazan entre las sombras de la narrativa principal, dando forma al mundo de maneras vistas y ocultas.';
     }
 
     return (

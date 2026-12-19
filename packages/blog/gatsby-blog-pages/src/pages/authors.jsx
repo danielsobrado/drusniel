@@ -22,7 +22,7 @@ const PageAuthors = props => {
 
   // Page header
   let pageHeader = 'Characters';
-  let pageSubheader = 'Step into the murky world of Astalor, where characters navigate the gray edges of morality, their destinies intertwined in a grim dance of power, betrayal, and survival.';
+  let pageSubheader = 'Step into the murky world of Ilondar, where characters navigate the gray edges of morality, their destinies intertwined in a grim dance of power, betrayal, and survival.';
 
   // Tab/section headers
   let mainHeader = 'Main Characters';
@@ -37,7 +37,7 @@ const PageAuthors = props => {
 
   if (language === "es") {
     pageHeader = 'Personajes';
-    pageSubheader = 'Entra al mundo oscuro de Astalor, donde los personajes exploran los límites oscuros de la ética, y sus vidas se entrelazan en un oscuro juego de poder, traición y supervivencia.';
+    pageSubheader = 'Entra al mundo oscuro de Ilondar, donde los personajes exploran los límites oscuros de la ética, y sus vidas se entrelazan en un oscuro juego de poder, traición y supervivencia.';
     mainHeader = 'Personajes Principales';
     secondaryHeader = 'Personajes Secundarios';
     godsHeader = 'Dioses';

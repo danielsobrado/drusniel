@@ -44,7 +44,7 @@ const copy = {
     title: 'Reading Index',
     subtitle:
       'A clean guide to every post in reading order. Search by chapter, title, category, or sequence to jump straight to the story you want.',
-    introTitle: 'Begin your journey through Astalor here',
+    introTitle: 'Begin your journey through Ilondar here',
     introSubtitle:
       'Start with a curated path into the story, then use the full index below to explore every chapter, prologue, and lore entry at your own pace.',
     searchPlaceholder: 'Search chapters, titles, categories, or sequence…',
@@ -81,7 +81,7 @@ const copy = {
     title: 'Índice de lectura',
     subtitle:
       'Una guía con todas las entradas en orden de lectura. Busca por capítulo, título, categoría o secuencia para llegar directo a la historia que quieres.',
-    introTitle: 'Inicia tu viaje a través de Astalor aquí',
+    introTitle: 'Inicia tu viaje a través de Ilondar aquí',
     introSubtitle:
       'Empieza con una ruta curada hacia la historia y luego usa el índice completo de abajo para explorar cada capítulo, prólogo y entrada de lore a tu ritmo.',
     searchPlaceholder: 'Busca capítulos, títulos, categorías o secuencia…',
@@ -608,15 +608,15 @@ const ReadIndexPage = (props) => {
         },
         {
           label: 'Lore',
-          title: 'La magia en Astalor',
+          title: 'La magia en Ilondar',
           description: 'Explora la magia, el mundo y el contexto antes de seguir con la historia principal.',
-          url: '/la-magia-en-astalor/',
+          url: '/la-magia-en-ilondar/',
         },
         {
           label: 'Regiones',
-          title: 'Regiones de Astalor',
+          title: 'Regiones de Ilondar',
           description: 'Una ruta rápida para descubrir los lugares clave antes de leer más capítulos.',
-          url: '/descubriendo-las-regiones-de-astalor/',
+          url: '/descubriendo-las-regiones-de-ilondar/',
         },
       ]
     : [
@@ -634,15 +634,15 @@ const ReadIndexPage = (props) => {
         },
         {
           label: 'Lore',
-          title: 'Magic in Astalor',
+          title: 'Magic in Ilondar',
           description: 'Explore the magic, world, and deeper context before continuing the main narrative.',
-          url: '/magic-in-astalor/',
+          url: '/magic-in-ilondar/',
         },
         {
           label: 'Regions',
-          title: 'Discovering the Regions of Astalor',
+          title: 'Discovering the Regions of Ilondar',
           description: 'A quick route for learning the key places before reading further chapters.',
-          url: '/discovering-the-regions-of-astalor/',
+          url: '/the-regions-of-ilondar/',
         },
       ]
 

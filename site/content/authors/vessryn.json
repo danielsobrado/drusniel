@@ -1,0 +1,32 @@
+{
+  "name": "Vessryn",
+  "title": "Keeper of Ledgers",
+  "titlees": "Guardián de los Registros",
+  "description": "A travelling record-keeper hired to write down the debts, oaths and promises other people would rather forget. Calm, precise, with a slight smile that means he has noticed more than he intends to say. His ledgers mean little without him to read them, which keeps him useful, protected and permanently suspect. Somewhere in the oldest one is a debt owed by Vessryn himself, with the creditor's name carefully erased.",
+  "descriptiones": "Un registrador viajero contratado para anotar las deudas, juramentos y promesas que otros preferirían olvidar. Tranquilo y preciso, con una leve sonrisa que significa que ha notado más de lo que piensa decir. Sus libros significan poco sin él para leerlos, lo que lo mantiene útil, protegido y permanentemente sospechoso. En algún lugar del más antiguo hay una deuda del propio Vessryn, con el nombre del acreedor cuidadosamente borrado.",
+  "thumbnail": "vessryn.jpg",
+  "god": false,
+  "secondary": true,
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/drusniel/"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/twitter"
+    },
+    {
+      "name": "Website",
+      "url": "https://danielsobrado.com"
+    }
+  ],
+  "skills": [
+    "Record-keeping",
+    "Memory"
+  ],
+  "skillses": [
+    "Registro",
+    "Memoria"
+  ]
+}

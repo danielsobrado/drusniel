@@ -95,29 +95,29 @@ const PageContact = props => {
   const englishLinks = [
     { text: 'Prologue 1: The Call to Zuraldi', url: '/the-call-to-zuraldi/' },
     { text: `${chapterOneLabelEn}: Secrets and Shadows`, url: '/secrets-and-shadows/' },
-    { text: 'Astalor regions', url: '/discovering-the-regions-of-astalor/' },
-    { text: 'Magic in Astalor', url: '/magic-in-astalor/' },
+    { text: 'Ilondar regions', url: '/the-regions-of-ilondar/' },
+    { text: 'Magic in Ilondar', url: '/magic-in-ilondar/' },
     { text: 'Lore', url: '/en/tag/lore/' },
   ];
 
   const spanishLinks = [
     { text: 'Prólogo 1: La llamada a Zuraldi', url: '/la-llamada-a-zuraldi/' },
     { text: `${chapterOneLabelEs}: Secretos y Sombras`, url: '/secretos-y-sombras/' },
-    { text: 'Regiones de Astalor', url: '/descubriendo-las-regiones-de-astalor/' },
-    { text: 'Magia en Astalor', url: '/la-magia-en-astalor/' },
+    { text: 'Regiones de Ilondar', url: '/descubriendo-las-regiones-de-ilondar/' },
+    { text: 'Magia en Ilondar', url: '/la-magia-en-ilondar/' },
     { text: 'Historia y Mitología', url: '/es/tag/historia/' },
   ];
 
   const links = language === 'es' ? spanishLinks : englishLinks;
   
-  let header = "Begin your journey through Astalor here";
+  let header = "Begin your journey through Ilondar here";
   if (language === "es") {
-    header = "Inicia tu viaje a través de Astalor aquí";
+    header = "Inicia tu viaje a través de Ilondar aquí";
   }
   
-  let subheader = "How to read the blog? Dive into the lore to explore the regions, magic, and races of Astalor, or plunge directly into the adventure, choosing to unravel the lore at your own pace later on.";
+  let subheader = "How to read the blog? Dive into the lore to explore the regions, magic, and races of Ilondar, or plunge directly into the adventure, choosing to unravel the lore at your own pace later on.";
   if (language === "es") {
-    subheader = "¿Cómo leer el blog? Sumérgete en la mitología para explorar las regiones, la magia y las razas de Astalor, o comienza directamente con la aventura, optando por desentrañar la mitología a tu propio ritmo más adelante.";
+    subheader = "¿Cómo leer el blog? Sumérgete en la mitología para explorar las regiones, la magia y las razas de Ilondar, o comienza directamente con la aventura, optando por desentrañar la mitología a tu propio ritmo más adelante.";
   }
 
   return (
