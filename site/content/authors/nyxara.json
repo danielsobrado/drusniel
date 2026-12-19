@@ -2,8 +2,8 @@
   "name": "Nyxara",
   "title": "Warlord of Wyrmreach",
   "titlees": "Señora de la Guerra de Wyrmreach",
-  "description": "Nyxara is a commanding warlord in dark armor, whose authority appears political and absolute. People obey her instantly. She speaks rarely and decisively, treating war like logistics.",
-  "descriptiones": "Nyxara es una imponente señora de la guerra en armadura oscura, cuya autoridad parece política y absoluta. La gente la obedece instantáneamente. Habla raramente y de forma decisiva, tratando la guerra como logística.",
+  "description": "Nyxara rules Wyrmreach the way other people run a storehouse: count everything, waste nothing, punish theft. She wears dark armour, speaks seldom, and expects to be obeyed the first time. War, to her, is not glory. It is supply, ground, and men spent where they buy the most.",
+  "descriptiones": "Nyxara gobierna Wyrmreach como otros llevan un almacén: contar todo, no desperdiciar nada, castigar el robo. Lleva armadura oscura, habla poco y espera que la obedezcan a la primera. La guerra, para ella, no es gloria. Es suministro, terreno y hombres gastados donde más rinden.",
   "thumbnail": "nyxara.jpg",
   "god": false,
   "social": [

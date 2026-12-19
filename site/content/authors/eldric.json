@@ -2,8 +2,8 @@
   "name": "Eldric",
   "title": "Captain",
   "titlees": "Capitán",
-  "description": "Eldric is a middle-aged human warrior and tactician, formerly a frontier commander. Dismissed after losing guards to Grukmar trap, he was proven right about organized threats. He seeks vindication and restoration of honor through prevention.",
-  "descriptiones": "Eldric es un guerrero y táctico humano de mediana edad, anteriormente comandante de frontera. Despedido tras perder guardias en una trampa Grukmar, se demostró que tenía razón sobre las amenazas organizadas. Busca vindicación y restauración del honor mediante la prevención.",
+  "description": "Eldric commanded on the frontier until a Grukmar trap killed his guards and his superiors needed a name to blame. His was nearest. The trouble is, he was right: the attacks were organised, and they have not stopped. He wants his honour back. More than that, he wants to be there next time before the trap closes.",
+  "descriptiones": "Eldric mandaba en la frontera hasta que una trampa grukmar mató a sus guardias y sus superiores necesitaron un nombre al que culpar. El suyo era el más cercano. El problema es que tenía razón: los ataques estaban organizados, y no han parado. Quiere recuperar su honor. Y más que eso, quiere estar allí la próxima vez antes de que la trampa se cierre.",
   "thumbnail": "eldric.jpg",
   "god": false,
   "social": [
