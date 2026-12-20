@@ -28,7 +28,7 @@ Sage speaks through him the vocabulary goes older and larger than his own.
 choose to give. "This is a transaction. I'm not disguising it as charity."
 Genuine interest, morally incompatible conclusions. CAPS only in dragon
 form, and then short: "HE ASKED FOR THREE WEEKS." Never pleads, never
-threatens twice.
+threatens twice. Romantic framing for Drusniel sits with her, nowhere else.
 
 **Szoravel** — Clipped protocol speech. Fragments, procedure, requirements.
 "Recorded." "Insufficient." "Assessment before transfer." Speaks to the
@@ -47,8 +47,9 @@ investment, return. It does not override Drusniel's will; it removes the
 delay between his beliefs and his body. Keep that distinction. Final word
 of Book 1 register: "WALK."
 
-**Annariel** — Present early, returns late (Ch. 46). Keep her sparse; the
-identity question around her and the Voice is unresolved on purpose.
+**Annariel** — Present early, returns late (Ch. 46). Keep him sparse; the
+identity question around him and the Voice is unresolved on purpose. He is
+Drusniel's friend, nothing else. No romantic framing.
 
 ## West storyline
 
