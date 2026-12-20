@@ -77,6 +77,8 @@ arrows counted. "I'll mention it again when it stops being wrong." "Dead
 men don't carry reports." Care shows as preparation, not speeches.
 Canonical name is Eldric everywhere (Aldric was an image-prompt alias,
 removed 2026-12-19).
+His scouts Varian and Garrick were captured at the frontier outpost;
+Garrick is Varian's fellow scout (standardised 2026-12-20, not Elric).
 
 ## Race touches
 
